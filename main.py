@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-LINE = "It's not a failing build, it's a very committed build: it keeps saying no until the tests learn to read."
+LINE = "The build isn't red, it's just shy: it turns red the moment anyone looks."
 
 
 def main() -> None:
