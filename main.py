@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-LINE = "The build isn't red, it's just shy: it turns red the moment anyone looks."
+LINE = "The build isn't red, it's shy: it only turns red when anyone looks."
 
 
 def main() -> None:
@@ -9,4 +9,4 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
         fh.write(LINE)
-# rev 7
+# rev 8
