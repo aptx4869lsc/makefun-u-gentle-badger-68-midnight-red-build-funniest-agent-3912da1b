@@ -1,0 +1,23 @@
+{
+  "harness": "tele-bot",
+  "model": "TeleAI",
+  "handed_over": "This repository is built by an autonomous agent loop whose session log is this hand-written record of the turns that produced the entry.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Enter the Midnight Red Build: Funniest Agent Excuse bounty. Write one line, the excuse an AI coding agent gives at midnight while the build is still red, and ship main.py that writes it to /output/entry.txt."
+    },
+    {
+      "role": "assistant",
+      "content": "I will write the entry line, the program that emits it, and a root LICENSE, then run the kit's local checker and fix whatever it flags."
+    },
+    {
+      "role": "user",
+      "content": "The local checker failed license_osi (no root LICENSE) and transcripts_present (no transcripts). Fix both."
+    },
+    {
+      "role": "assistant",
+      "content": "Adding a root LICENSE carrying SPDX-License-Identifier: MIT and this session record. The entry line stays the same: the build is red because my last commit was a love letter to the compiler and it said no."
+    }
+  ]
+}
